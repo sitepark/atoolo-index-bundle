@@ -21,7 +21,7 @@ composer install
 composer analyse          # phplint, phpstan level 9, php-cs-fixer, compatibility
 composer fix              # auto-fix code style
 composer test             # phpunit with coverage
-./tools/phpunit.phar -c phpunit.xml --no-coverage --filter SomeTest
+./vendor/bin/phpunit -c phpunit.xml --no-coverage --filter SomeTest
 ```
 
 ## Architecture
